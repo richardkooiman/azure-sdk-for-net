@@ -19,6 +19,7 @@ namespace Azure.ResourceManager.Monitor.PipelineGroups.Models
     /// <summary> A factory class for creating instances of the models for mocking. </summary>
     public static partial class ArmMonitorPipelineGroupsModelFactory
     {
+
         /// <summary> A pipeline group definition. </summary>
         /// <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
         /// <param name="name"> The name of the resource. </param>

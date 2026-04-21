@@ -1,4 +1,0 @@
-directory: specification/monitor/Microsoft.Monitor.PipelineGroups.Management
-commit: bb862b152d740308a3575affe302e23acf4213e4
-repo: Azure/azure-rest-api-specs
-emitterPackageJsonPath: eng/azure-typespec-http-client-csharp-mgmt-emitter-package.json

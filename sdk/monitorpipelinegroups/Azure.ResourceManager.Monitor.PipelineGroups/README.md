@@ -1,4 +1,4 @@
-# Microsoft Azure Monitor management client library for .NET
+# Microsoft Azure Monitor pipelines management client library for .NET
 
 The Azure Monitor pipeline extends the data collection capabilities of Azure Monitor to your local data center and multicloud environments. It enables at-scale collection, transformation, and routing of telemetry data before sending it to Azure Monitor in the cloud. The pipeline can cache data locally, sync with the cloud when connectivity is restored, and route telemetry to Azure Monitor in cases where clients can't send data directly to the cloud.
 
